@@ -46,3 +46,30 @@ el carácter de inicio el largo de la  subcadena
 */
 
 SELECT substring(descripcion_at from 1 for 5) FROM tb_articulos;
+
+/*
+F. Split_part
+Divide una cadena de texto de acuerdo a un separador
+indicado, luego puedes obtener uno de las partes
+de acuerdo a un índice
+*/
+
+SELECT *, split_part(marca_at, ' ', 2) AS marca_dos FROM tb_articulos;
+
+/*
+G. String_to_array
+Convierte una cadena de texto en un array en donde
+cada elemento es una palabra que se separó por un 
+delimitador predeterminado
+*/
+
+SELECT *, string_to_array(marca_at, ' ') AS marca_dos FROM tb_articulos;
+
+/*
+H. Unnest
+Función muy poderosa que permite convertir los elementos 
+de un array en un nuevo registro para una tabla; las demás 
+columnas permanecen igual con los mismos elementos
+*/
+
+SELECT *, unnest(string_to_array(marca_at, ' ')) AS marca_dos FROM tb_articulos;

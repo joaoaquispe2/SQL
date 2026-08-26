@@ -22,8 +22,17 @@ Toda la información de este proyecto fue obtenida de una guía de YouTube, otra
 
 A continuación veremos una descripción de los módulos de aprendizaje [^1]
 
-> 1. Fundamentos: 
-> 
+> 1. **Fundamentos**: Conocimientos previos sobre **SQL** y bases de datos
+> 2. **Consultas Básicas**: Consultas básicas y condiciones primarias
+> 3. **Funciones SQL**: Funciones de promedio, suma, contar
+> 4. **Agrupación y Agregación**: Agrupar consultas de acuerdo a valores de las filas en común
+> 5. **Joins**: Uniones de tablas
+> 6. **Subqueries**: Consultas dentro de otras
+> 7. **Common Table Expressions**: Tablas temporales que puedes usar en consultas
+> 8. **Window Functions**: Añadir nuevas columnas sin agrupación
+> 9. **Diseño de BD**: Cómo crear y organizar Bases de Datos
+> 10. **Objetos de BD**: Objetos como vistas, indices o funciones
+> 11. **Estructuras de Control**:Estructuras condicionales
 
 El proyecto también se enfoca ligeramente en conceptos generales para manejar, crear y administrar una base de datos. Pero para conocimiento más profundo se puede revisar los conocimientos recopilados en el siguiente link:
 
